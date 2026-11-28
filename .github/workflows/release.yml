@@ -20,7 +20,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: '1.26.8'
+          go-version: '1.26.11'
       - name: Verify
         run: |
           go mod tidy
@@ -72,7 +72,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: '1.26.8'
+          go-version: '1.26.11'
 
       - name: Build
         env:
